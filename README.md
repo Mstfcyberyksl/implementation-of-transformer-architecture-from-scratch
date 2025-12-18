@@ -41,12 +41,6 @@ To run this project, you need the following libraries:
 *   Matplotlib
 *   NumPy
 
-You can install the dependencies using pip:
-
-```bash
-pip install torch pandas tokenizers tqdm matplotlib numpy
-```
-
 ## Usage
 
 Follow these steps to run the project:
@@ -64,6 +58,8 @@ Follow these steps to run the project:
 
 5.  **Evaluate**:
     Run `evaluate.ipynb` to visualize the training loss and gradients. *Note: You may need to update the `CHECKPOINT_PATH` variable in this notebook to point to your specific checkpoint file.*
+
+    ![Training Results](training.png)
 
 ## References
 
